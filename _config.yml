@@ -1,3 +1,5 @@
-theme: jekyll-theme-reverie
+remote_theme: pages-themes/time-machine@v0.2.0
 title: Cardillo's Homepage
 description: Lorum Ipsumationarily
+plugins:
+- jekyll-remote-theme\
