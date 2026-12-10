@@ -2,7 +2,7 @@
 
 <p>Welcome to my page!</p>
 
-![image of self](/images/photos/gradme.jpg "Look at this idiot")
+![image of self](/images/photos/gradme.jpeg "Look at this idiot")
 
 ## Education
 
